@@ -52,12 +52,6 @@ To average the estimates from Step 2 and save `results/recovery.png`, run
 python run.py --mode aggregate
 ```
 
-To reproduce the figure below directly from the original unrounded estimates, run
-
-```bash
-python run.py --mode aggregate --input reference/estimates.csv
-```
-
 
 **Recovery of transition probabilities under the correctly specified 2 × 3 × 3 model.**
 
